@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>The Dev Journey</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body{
+        background:#ececec;
+    }
+
+    /* HEADER */
+    header{
+        background:#2d2d2d;
+        color:white;
+        text-align:center;
+        padding:20px 0;
+        border-bottom:1px solid #444;
+    }
+
+    header h1{
+        font-size:28px;
+        margin-bottom:5px;
+    }
+
+    header p{
+        font-size:12px;
+        color:#cfcfcf;
+        margin-bottom:15px;
+    }
+
+    nav a{
+        display:inline-block;
+        background:#555;
+        color:white;
+        text-decoration:none;
+        padding:6px 12px;
+        margin:0 4px;
+        font-size:12px;
+        border-radius:2px;
+    }
+
+    nav a:hover{
+        background:#777;
+    }
+
+    /* MAIN CONTAINER */
+    .container{
+        width:980px;
+        margin:20px auto;
+        background:white;
+        border:1px solid #d0d0d0;
+        padding:10px;
+    }
+
+    /* BLOG CARD */
+    .post{
+        border-bottom:1px solid #ddd;
+        padding-bottom:25px;
+        margin-bottom:25px;
+    }
+
+    .post h2{
+        font-size:24px;
+        color:#222;
+        margin-bottom:10px;
+    }
+
+    .meta{
+        font-size:11px;
+        color:#777;
+        margin-bottom:15px;
+    }
+
+    .post img{
+        width:100%;
+        height:auto;
+        border:1px solid #ccc;
+    }
+
+    .post p{
+        margin-top:15px;
+        font-size:14px;
+        line-height:1.7;
+        color:#444;
+    }
+
+    .btn{
+        display:inline-block;
+        margin-top:15px;
+        background:#2d6cdf;
+        color:white;
+        text-decoration:none;
+        padding:8px 14px;
+        font-size:12px;
+        border-radius:3px;
+    }
+
+    .btn:hover{
+        background:#1d56b8;
+    }
+
+    /* FOOTER */
+    footer{
+        background:#2d2d2d;
+        color:white;
+        text-align:center;
+        padding:18px;
+        margin-top:30px;
+        font-size:12px;
+    }
+
+    @media(max-width:1000px){
+        .container{
+            width:95%;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>The Dev Journey</h1>
+    <p>Learning HTML & CSS one step at a time</p>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<div class="container">
+
+    <div class="secondcontainer">
+        <h2>Understanding Inline CSS</h2>
+
+        <div class="meta">
+            Published on Oct 24, 2023 by Admin
+        </div>
+
+        <img src="code.jpeg" alt="this is an image">
+
+        <p>
+            Inline CSS is a way to style HTML elements directly within the tag.
+            While it's not the best approach for large projects, it’s useful for
+            quick tests and understanding how styles apply to specific elements.
+        </p>
+
+        <a href="#" class="btn">Read Full Article</a>
+    </div>
+
+    <div class="post">
+        <h2>Why HTML Structure Matters</h2>
+
+        <div class="meta">
+            Published on Oct 22, 2023 by Admin
+        </div>
+
+        <p>
+            Before diving into fancy styling, having a solid HTML structure is key.
+            Using the right tags for headings, paragraphs, and links makes your
+            website accessible and easy to read.
+        </p>
+
+        <a href="#" class="btn">Read Full Article</a>
+    </div>
+
+</div>
+
+<footer>
+    © 2023 My Practice Blog. All rights reserved.
+</footer>
+
+</body>
+</html>

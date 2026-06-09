@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Composer</title>
+</head>
+<body>
+    <div style="font-size: 20px;">
+   <span> <img src="logo-composer-transparent.png" ="this is an image" style="height: 40px; margin-left: 80px; margin-top: 20px;"></span>
+   <span style="color: blue;">Home|</span>
+   <span style="color: blue;">Getting Started|</span>
+   <span style="color: blue;" >Download|</span>
+   <span style="color: blue;">Documentation|</span>
+   <span style="color: blue;">Browse packages|</span><br><br>
+
+    </div >
+    <div style="margin-left: 50px;">
+        <ol>
+            <li>Dependency Management</li>
+            <li>System Requirement</li>
+            <li>Installation-Linux/Unix/macOS</li>
+            
+        </ol>
+        <dl>
+            <dt style="margin: left 20px;">1.Downloading the Composer Executable</dt>
+            <dd>1.Locally</dd>
+            <dd>2.Globally</dd>
+        </dl>
+        <dl>
+            <dt>4.Installation- Windows</dt>
+            <dd>1.Using the Installer</dd>
+            <dd>2.Manual Installation</dd>
+        </dl>
+        <ol>
+            <li>Docker Image</li>
+            <li>Using Composer</li>
+        </ol>
+
+    </div>
+    <div style="margin-left: 25px; border: 0px solid; border-color: violet; border-width: 100%;" >
+      <b> <P style="font-size: 30px;">Introduction #</P></b>
+       <p style="font-size: 20px;">Composer is a tool for dependency management in PHP. It allows you to declare the libraries your project depends on and it will manage (install/update) them for you.</p>
+       <b><p style="font-size: 30px;">Dependency Management #</p></b>
+       <p style="font-size: 20px;">Composer is not a package manager in the same sense as Yum or Apt are. Yes, it deals with "packages" or libraries, but it manages them on a per-project basis, installing them in a directory (e.g. vendor) inside your project. By default, it does not install anything globally. Thus, it is a dependency manager. It does however support a "global" project for convenience via the global command.</p>
+       <p style="font-size: 20px;">
+This idea is not new and Composer is strongly inspired by node's npm and ruby's bundler.</p>
+<p style="font-size: 20px;">Suppose:</p>
+       <ol>
+        <li>You have a project that depends on a number of libraries.</li>
+        <li>Some of those libraries depend on other libraries.</li>
+       </ol>
+       <p style="font-size: 20px;">Composer:</p>
+<ol>
+    <li>Enables you to declare the libraries you depend on.</li>
+    <li>Finds out which versions of which packages can and need to be installed, and installs them (meaning it downloads them into your project).</li>
+    <li>You can update all your dependencies in one command.</li>
+</ol>
+<p style="font: size 20px;">See the Basic usage chapter for more details on declaring dependencies.</p>
+<b><P style="font-size: 30px;">System Requirements #</P></b>
+<P>Composer in its latest version requires PHP 7.2.5 to run. A long-term-support version (2.2.x) still offers support for PHP 5.3.2+ in case you are stuck with a legacy PHP version. A few sensitive php settings and compile flags are also required, but when using the installer you will be warned about any incompatibilities.</P>
+<p>Composer needs several supporting applications to work effectively, making the process of handling package dependencies more efficient. For decompressing files, Composer relies on tools like 7z (or 7zz), gzip, tar, unrar, unzip and xz. As for version control systems, Composer integrates seamlessly with Fossil, Git, Mercurial, Perforce and Subversion, thereby ensuring the application's smooth operation and management of library repositories. Before using Composer, ensure that these dependencies are correctly installed on your system.</p>
+<p>Composer needs several supporting applications to work effectively, making the process of handling package dependencies more efficient. For decompressing files, Composer relies on tools like 7z (or 7zz), gzip, tar, unrar, unzip and xz. As for version control systems, Composer integrates seamlessly with Fossil, Git, Mercurial, Perforce and Subversion, thereby ensuring the application's smooth operation and management of library repositories. Before using Composer, ensure that these dependencies are correctly installed on your system.</p>
+
+<p>Composer is multi-platform and we strive to make it run equally well on Windows, Linux and macOS.</p>
+
+ <b><P style="font-size: 30px;">Installation - Linux / Unix / macOS#</P></b>
+
+  <b><P style="font-size: 20px;">Downloading the Composer Executable#</P></b>
+<p>Composer offers a convenient installer that you can execute directly from the command line. Feel free to download this file or review it on GitHub if you wish to know more about the inner workings of the installer. The source is plain PHP.</p>
+
+<p>There are, in short, two ways to install Composer. Locally as part of your project, or globally as a system wide executable.</p>
+
+<b><P style="font-size: 20px;">Locally#</P></b>
+<p>To install Composer locally, run the installer in your project directory. See the Download page for instructions.</p>
+
+<p>The installer will check a few PHP settings and then download composer.phar to your working directory. This file is the Composer binary. It is a PHAR (PHP archive), which is an archive format for PHP which can be run on the command line, amongst other things.</p>
+
+<p>Now run php composer.phar in order to run Composer.</p>
+
+<p>You can install Composer to a specific directory by using the --install-dir option and additionally (re)name it as well using the --filename option. When running the installer when following the Download page instructions add the following parameters:</p>
+
+
+<div style="border: 1px transparent; background-color: #F5F2F0; height:70px; " >
+    <p style="padding: 20px 30px;"> php composer-setup.php --install-dir=bin --filename=composer</p>
+</div>
+
+
+    
+    
+    
+</body>
+</html>
