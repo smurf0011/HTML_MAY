@@ -39,5 +39,6 @@ background-color: black;
 }
 .box6{
 background-color: blue;
-grid-column: 1/4;
+grid-column: 1/4
+;
 }
